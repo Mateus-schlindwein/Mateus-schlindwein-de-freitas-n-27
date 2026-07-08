@@ -1,102 +1,212 @@
-<p>Mateus Schlindein de Freitas</p>
 <!DOCTYPE html>
 <html lang="pt-BR">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Currículo - Yano Mateus</title>
+    <title>Currículo - Mateus Schlindein de Freitas</title>
     <style>
+        :root {
+            --primary-color: #1e3a8a; /* Azul profissional/corporativo */
+            --text-color: #334155;
+            --light-bg: #f8fafc;
+            --border-color: #cbd5e1;
+        }
+
         body {
-            font-family: Arial, sans-serif;
+            font-family: 'Segoe UI', Arial, sans-serif;
             line-height: 1.6;
             margin: 0;
             padding: 0;
-            background-color: #f4f4f9;
-            color: #333;
+            background-color: var(--light-bg);
+            color: var(--text-color);
         }
+
         .container {
-            max-width: 800px;
-            margin: 30px auto;
-            background: #fff;
-            padding: 40px;
+            max-width: 850px;
+            margin: 40px auto;
+            background: #ffffff;
+            padding: 50px;
             border-radius: 8px;
-            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
         }
+
+        header {
+            border-bottom: 3px solid var(--primary-color);
+            padding-bottom: 20px;
+            margin-bottom: 30px;
+        }
+
         h1 {
-            color: #2c3e50;
-            margin-bottom: 5px;
+            color: var(--primary-color);
+            margin: 0 0 10px 0;
+            font-size: 2.2em;
+            letter-spacing: -0.5px;
         }
+
         .contato {
-            color: #7f8c8d;
-            margin-bottom: 25px;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 15px 30px;
+            font-size: 0.95em;
+            color: #475569;
+        }
+
+        .contato span {
+            display: flex;
+            align-items: center;
+        }
+
+        h2 {
+            color: var(--primary-color);
+            font-size: 1.3em;
+            margin-top: 30px;
+            margin-bottom: 15px;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            display: flex;
+            align-items: center;
+        }
+
+        h2::after {
+            content: '';
+            flex: 1;
+            margin-left: 15px;
+            height: 1px;
+            background-color: var(--border-color);
+        }
+
+        p {
+            margin: 0 0 15px 0;
+            text-align: justify;
+        }
+
+        .formacao-item {
+            margin-bottom: 15px;
+        }
+
+        .formacao-titulo {
+            font-weight: bold;
+            color: #1e293b;
+        }
+
+        .instituicao {
+            color: #64748b;
             font-size: 0.95em;
         }
-        h2 {
-            color: #2980b9;
-            border-bottom: 2px solid #2980b9;
-            padding-bottom: 5px;
-            margin-top: 25px;
-            text-transform: uppercase;
-            font-size: 1.2em;
+
+        .grid-skills {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 20px;
         }
+
         ul {
+            margin: 0;
             padding-left: 20px;
         }
+
         li {
-            margin-bottom: 5px;
+            margin-bottom: 8px;
         }
-        .curso-info {
-            font-style: italic;
-            color: #555;
-            margin-bottom: 10px;
+
+        .sub-lista {
+            margin-top: 5px;
+            color: #64748b;
+            font-size: 0.9em;
+            list-style-type: circle;
+        }
+
+        @media (max-width: 600px) {
+            .container {
+                padding: 20px;
+                margin: 10px;
+            }
+            .grid-skills {
+                grid-template-columns: 1fr;
+            }
+            .contato {
+                flex-direction: column;
+                gap: 5px;
+            }
         }
     </style>
 </head>
 <body>
 
 <div class="container">
-    <h1>Yano Mateus</h1>
-    <div class="contato">
-        Campina Grande do Sul / Curitiba – PR <br>
-        Telefone: (41) 99801-0382 <br>
-        E-mail: yanomateus0@gmail.com
-    </div>
+    
+    <header>
+        <h1>Mateus Schlindein de Freitas</h1>
+        <div class="contato">
+            <span>📍 Campina Grande do Sul / Curitiba – PR</span>
+            <span>📞 (41) 99801-0382</span>
+            <span>✉️ yanomateus0@gmail.com</span>
+        </div>
+    </header>
 
-    <h2>Objetivo</h2>
-    <p>Busco oportunidade de primeiro emprego na modalidade Jovem Aprendiz, com o objetivo de desenvolver habilidades profissionais, adquirir experiência no mercado de trabalho e contribuir com responsabilidade, organização e dedicação para o crescimento da empresa.</p>
+    <section>
+        <h2>Perfil Profissional & Objetivo</h2>
+        <p>
+            Estudante dedicado buscando ingressar no mercado de trabalho através do programa <strong>Jovem Aprendiz</strong>. 
+            Possuo sólida formação complementar voltada para as áreas administrativa, financeira e atendimento ao cliente desenvolvida junto ao CIEE/PR. 
+            Busco uma oportunidade para aplicar meus conhecimentos em rotinas de escritório, organização de documentos e suporte operacional, 
+            visando contribuir com proatividade, excelente comunicação e foco em resultados para o crescimento da organização.
+        </p>
+    </section>
 
-    <h2>Formação Acadêmica</h2>
-    <p><strong>Ensino Médio – Cursando (último ano)</strong><br>
-    Período: Manhã</p>
+    <section>
+        <h2>Formação Acadêmica</h2>
+        <div class="formacao-item">
+            <div class="formacao-titulo">Ensino Médio – Cursando (Último Ano)</div>
+            <div class="instituicao">Período: Manhã | Previsão de conclusão: Dezembro de 2026</div>
+        </div>
+    </section>
 
-    <h2>Cursos Complementares – CIEE/PR</h2>
-    <p class="curso-info">Todos os cursos com carga horária de 42 horas:</p>
-    <ul>
-        <li>Inclusão Digital</li>
-        <li>Auxiliar Administrativo – Administração e Gestão de Documentos</li>
-        <li>Auxiliar Administrativo – Financeiro e Contábil</li>
-        <li>Raciocínio Lógico</li>
-        <li>Raciocínio Lógico Matemático</li>
-        <li>Estratégias para Falar em Público</li>
-        <li>Administração do Tempo</li>
-        <li>Educação Financeira</li>
-    </ul>
+    <section>
+        <h2>Cursos Complementares – CIEE/PR</h2>
+        <p><em>Formações focadas no desenvolvimento corporativo, com carga horária total superior a 330 horas (42h por módulo):</em></p>
+        
+        <ul>
+            <li><strong>Auxiliar Administrativo e Gestão:</strong> Administração, Gestão de Documentos, Arquivística e Administração do Tempo.</li>
+            <li><strong>Finanças Corporativas:</strong> Rotinas do Auxiliar Financeiro, Noções Contábeis e Educação Financeira.</li>
+            <li><strong>Comunicação e Raciocínio:</strong> Estratégias Avançadas para Falar em Público, Raciocínio Lógico e Raciocínio Lógico Matemático.</li>
+            <li><strong>Tecnologia:</strong> Inclusão Digital e ferramentas essenciais de escritório.</li>
+        </ul>
+    </section>
 
-    <h2>Habilidades</h2>
-    <ul>
-        <li>Organização e responsabilidade</li>
-        <li>Facilidade para aprender</li>
-        <li>Boa comunicação</li>
-        <li>Noções administrativas e financeiras</li>
-        <li>Conhecimentos básicos de informática</li>
-        <li>Trabalho em equipe</li>
-    </ul>
+    <section>
+        <h2>Habilidades e Competências</h2>
+        <div class="grid-skills">
+            <div>
+                <strong>Técnicas (Hard Skills)</strong>
+                <ul>
+                    <li>Noções de rotinas administrativas</li>
+                    <li>Organização e controle de arquivos</li>
+                    <li>Conhecimentos básicos de informática (Pacote Office)</li>
+                    <li>Conhecimento em cálculos financeiros básicos</li>
+                </ul>
+            </div>
+            <div>
+                <strong>Comportamentais (Soft Skills)</strong>
+                <ul>
+                    <li>Excelente comunicação verbal e escrita</li>
+                    <li>Facilidade e agilidade para aprender sistemas</li>
+                    <li>Foco no trabalho em equipe e colaboração</li>
+                    <li>Pontualidade, organização e responsabilidade</li>
+                </ul>
+            </div>
+        </div>
+    </section>
 
-    <h2>Informações Adicionais</h2>
-    <ul>
-        <li>Disponibilidade no período da tarde</li>
-        <li>Interesse em vagas administrativas, atendimento e áreas operacionais para desenvolvimento profissional</li>
-    </ul>
+    <section>
+        <h2>Informações Adicionais</h2>
+        <ul>
+            <li><strong>Disponibilidade de horário:</strong> Período da tarde e noite (total flexibilidade após o horário escolar).</li>
+            <li><strong>Áreas de interesse:</strong> Administrativa, Atendimento ao Cliente, Recepção, Recursos Humanos e Áreas Operacionais.</li>
+            <li>Disposição imediata para início.</li>
+        </ul>
+    </section>
+
 </div>
 
 </body>
